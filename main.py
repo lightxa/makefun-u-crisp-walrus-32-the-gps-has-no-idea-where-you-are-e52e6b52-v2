@@ -7,11 +7,16 @@ deterministic, no network.
 
 import os
 
-LINE = (
-    "You missed your exit, so I have found you a better one: turn right "
-    "at the next junction and drive straight into the lake. Your "
-    "destination is just on the other side, trust me."
-)
+def get_line() -> str:
+    """Return the single GPS joke line for this entry."""
+    return (
+        "You missed your exit, so I have found you a better one: turn right "
+        "at the next junction and drive straight into the lake. Your "
+        "destination is just on the other side, trust me."
+    )
+
+
+LINE = get_line()
 
 
 def main() -> None:
